@@ -26,49 +26,91 @@ Eppabasic supports loading audio from files and playing it back via Javascript A
 
 # Syntax
 This is a simple code to show off a syntax proposal. It is yet to be decided whether keywords and function names should be with capitals (eg. IF, ADDTEXT) or with CamelCase(eg. If, AddText).
+
+## Defining variables
 ```
 DIM a AS INTEGER = 10
 DIM b AS INTEGER = 20
 DIM c AS INTEGER = (a + b) * a
+```
 
-' Arrays
+## Arrays
+```
+' Create one dimensional array
 DIM array(10) AS INTEGER
+' Set value to index 0
 array(0) = 15
+' Change array to contain indices from 17 to 20
 REDIM array(17 TO 20)
+
 ' Multidimensional arrays
 DIM array2(10, 20) AS INTEGER
 array2(10, 20) = 17
 
-ADDTEXT 10, 10, STR(c)
-IF a > b AND b < c THEN
-    FOR i = b TO a STEP -2
-        LINE 10, 30, TEXTWIDTH(STR(c)), 30 + i*20
-    NEXT i
-ELSE IF b > c THEN
-    SELECT a
-        CASE 0 TO 10
-            ' Values 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
-        CASE 11, 13
-            ' Values 11, 13
-        CASE ELSE
-             ' All other values, eg. negative values, 12, and values over 13
-    END SELECT
-ELSE
-    ' Do something
-END IF
+' Arrays can also be sorted
+SORT(array)
+SORT(array2)
+```
 
+##If-statements
+```
+IF a > b AND b < c THEN
+    ' Do something
+ELSE IF b > c THEN
+    ' Or now
+ELSE
+    ' Or now
+END IF
+```
+
+## For loops
+```
+FOR i = b TO a STEP -2
+    LINE 10, 30, TEXTWIDTH(STR(c)), 30 + i*20
+NEXT i
+```
+
+## Select
+```
+SELECT a
+    CASE 0 TO 10
+        ' Values 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+    CASE 11, 13
+        ' Values 11, 13
+    CASE ELSE
+         ' All other values, eg. negative values, 12, and values over 13
+END SELECT
+```
+
+## Do loops
+```
 DO
-    CLEAR
-    PRINT "Text"    ' Calls user defined function (though PRINT may later also be native)
-    ADD 10, 20      ' Call function as a sub
-    PRINT STR(10)   ' If function return value is used parameters must be in parenthesis
-    DRAWSCREEN
+    ' Do something
 FOREVER
 
+DO
+    ' Do something
+UNTIL a < b
+
+DO
+    ' Do something
+WHILE a != b
+```
+
+## Functions
+```
+' Calling functions
+PRINT "Text"    ' Calls user defined function (though PRINT may later also be native)
+ADD 10, 20      ' Call function as a sub
+PRINT STR(10)   ' If function return value is used parameters must be in parenthesis
+DRAWSCREEN      ' Without parameters
+
+' Defining function
 FUNCTION ADD(a AS INTEGER, b AS INTEGER) AS INTEGER
     RETURN a + b
 END FUNCTION
 
+' And a subprogram
 SUB PRINT(s AS STRING)
    STATIC y AS INTEGER = 0
    ADDTEXT 0, y, s
