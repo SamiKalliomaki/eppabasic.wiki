@@ -58,6 +58,12 @@ FOREVER
 FUNCTION ADD(a AS INTEGER, b AS INTEGER) AS INTEGER
     RETURN a + b
 END FUNCTION
+
+SUB PRINT(s AS STRING)
+   STATIC y AS INTEGER = 0
+   ADDTEXT 0, y, s
+   y = y + 10
+END SUB
 ```
 
 # Extensibility
@@ -65,7 +71,7 @@ The language can be extended by extension libraries (possibly only for developer
 Javascript:
 ```javascript
 function somefuncInJs(x1, y1, x2, y2) {
-    // Draw line
+    // Do something
 }
 ```
 Map:
