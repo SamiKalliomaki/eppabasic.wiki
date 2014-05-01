@@ -25,7 +25,7 @@ Eppabasic supports loading audio from files and playing it back via Javascript A
 * Copied code works without any other tweeking (no compiler settings)
 
 # Syntax
-This is a simple code to show off a syntax proposal. It is yet to be decided weather keywords and function names should be with capitals (eg. IF, ADDTEXT) or with CamleCase(eg. If, AddText).
+This is a simple code to show off a syntax proposal. It is yet to be decided whether keywords and function names should be with capitals (eg. IF, ADDTEXT) or with CamelCase(eg. If, AddText).
 ```
 DIM a AS INTEGER = 10
 DIM b AS INTEGER = 20
@@ -36,6 +36,17 @@ IF a > b AND b < c THEN
     FOR i = b TO a STEP -2
         LINE 10, 30, TEXTWIDTH(STR(c)), 30 + i*20
     NEXT i
+ELSE IF b > c THEN
+    SELECT a
+        CASE 0 TO 10
+            ' Values 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+        CASE 11, 13
+            ' Values 11, 13
+        CASE ELSE
+             ' All other values, eg. negative values, 12, and values over 13
+    END SELECT
+ELSE
+    ' Do something
 END IF
 
 DO
@@ -43,4 +54,27 @@ DO
     ' Stuck here
     DRAWSCREEN
 FOREVER
+
+FUNCTION ADD(a AS INTEGER, b AS INTEGER) AS INTEGER
+    RETURN a + b
+END FUNCTION
+```
+
+# Extensibility
+The language can be extended by extension libraries (possibly only for developers of Eppabasic). Extensions consist of Javascirpt file containing the program code of the extension and a map file mapping Eppabasic code to Javascript. For example:
+Javascript:
+```javascript
+function somefuncInJs(x1, y1, x2, y2) {
+    // Draw line
+}
+```
+Map:
+```
+FUNCTION SOME(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER
+    RETURN NATIVE(somefuncInJs(x1, y1, x2, y2))
+END FUNCTION
+```
+Or:
+```
+FUNCTION SOME(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER: somefuncInJs
 ```
