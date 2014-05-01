@@ -68,7 +68,7 @@ SUB PRINT(s AS STRING)
 END SUB
 ```
 
-# Extensibility
+# Extensions
 The language can be extended by extension libraries (possibly only for developers of Eppabasic). Extensions consist of Javascirpt file containing the program code of the extension and a map file mapping Eppabasic code to Javascript. For example:
 Javascript:
 ```javascript
@@ -76,13 +76,15 @@ function somefuncInJs(x1, y1, x2, y2) {
     // Do something
 }
 ```
-Map:
+Map file:
 ```
 FUNCTION SOME(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER
     RETURN NATIVE(somefuncInJs(x1, y1, x2, y2))
 END FUNCTION
 ```
-Or:
 ```
 FUNCTION SOME(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER: somefuncInJs
+```
+```
+DECLARE FUNCTION SOME ALIAS somefunctInJs(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER
 ```
