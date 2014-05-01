@@ -51,7 +51,9 @@ END IF
 
 DO
     CLEAR
-    ' Stuck here
+    PRINT "Text"    ' Calls user defined function (though PRINT may later also be native)
+    ADD 10, 20      ' Call function as a sub
+    PRINT STR(10)   ' If function return value is used parameters must be in parenthesis
     DRAWSCREEN
 FOREVER
 
