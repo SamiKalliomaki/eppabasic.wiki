@@ -31,6 +31,14 @@ DIM a AS INTEGER = 10
 DIM b AS INTEGER = 20
 DIM c AS INTEGER = (a + b) * a
 
+' Arrays
+DIM array(10) AS INTEGER
+array(0) = 15
+REDIM array(17 TO 20)
+' Multidimensional arrays
+DIM array2(10, 20) AS INTEGER
+array2(10, 20) = 17
+
 ADDTEXT 10, 10, STR(c)
 IF a > b AND b < c THEN
     FOR i = b TO a STEP -2
