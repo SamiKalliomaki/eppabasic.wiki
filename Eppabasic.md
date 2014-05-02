@@ -160,7 +160,7 @@ function mainloop() {
 // Start the game
 mainloop();
 ```
-We want our game to be programmed as desktop programs, so we have to find some trick to get around the problem. Here are listed some suggested solutions for the problem:
+We want games to be programmed as desktop programs, so we have to find some trick to get around the problem. Here are listed some suggested solutions for the problem:
 * Creating a mandatory sub to the language
 ```
 SUB UPDATE()
