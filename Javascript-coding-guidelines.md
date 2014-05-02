@@ -1,7 +1,7 @@
 This document defines some coding guidelines for Eppabasic. Guidelines are based on [Felix Geisendörfer](http://felixge.de/)'s [javascript guidelines](https://github.com/felixge/node-style-guide).
 
 ## Indention
-Use 2 spaces for indenting the code.
+Use 4 spaces for indenting the code.
 
 ## Newlines
 Use UNIX-newlines (\n).
