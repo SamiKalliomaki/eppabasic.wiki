@@ -25,7 +25,7 @@ Eppabasic supports loading audio from files and playing it back via Javascript A
 * Copied code works without any other tweeking (no compiler settings)
 
 # Syntax
-This is a simple code to show off a syntax proposal. It is yet to be decided whether keywords and function names should be with capitals (eg. IF, ADDTEXT) or with CamelCase(eg. If, AddText).
+This is a simple code to show off a syntax proposal. It is yet to be decided whether keywords and function names should be with capitals (ie. IF, ADDTEXT) or with CamelCase(ie. If, AddText).
 
 ## Defining variables
 ```
@@ -78,7 +78,7 @@ SELECT a
     CASE 11, 13
         ' Values 11, 13
     CASE ELSE
-         ' All other values, eg. negative values, 12, and values over 13
+         ' All other values, ie. negative values, 12, and values over 13
 END SELECT
 ```
 
@@ -120,6 +120,7 @@ END SUB
 
 # Extensions
 The language can be extended by extension libraries (possibly only for developers of Eppabasic). Extensions consist of Javascirpt file containing the program code of the extension and a map file mapping Eppabasic code to Javascript. For example:
+
 Javascript:
 ```javascript
 function somefuncInJs(x1, y1, x2, y2) {
@@ -137,4 +138,38 @@ FUNCTION SOME(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INT
 ```
 ```
 DECLARE FUNCTION SOME ALIAS somefunctInJs(x1 AS INTEGER, y1 AS INTEGER, x2 AS INTEGER, y2 AS INTEGER) AS INTEGER
+```
+
+# Main loop
+There is one big difference between desktop and web programs, namely the main loop. In desktop programs one can write a main loop quite easily:
+```c++
+while (1) {
+    input();
+    update();
+    render();
+}
+```
+This is not the case with the Javascript. In Javascript one has to write a game loop asynchronously:
+```javascript
+function mainloop() {
+    input();
+    update();
+    render();
+    window.requestAnimationFrame(mainloop);
+}
+// Start the game
+mainloop();
+```
+We want our game to be programmed as desktop programs, so we have to find some trick to get around the problem. Here are listed some suggested solutions for the problem:
+* Creating a mandatory sub to the language
+```
+SUB UPDATE()
+    ' Update and rerender the screen
+END SUB
+```
+* Adding a new type of loop
+```
+DO
+    ' Update and rerender the screen
+RENDER
 ```
