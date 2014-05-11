@@ -1,10 +1,10 @@
-Eppabasic is a new, simple web based basic language inspired by [Coolbasic](http://www.coolbasic.com/index.php?lang=en). The idea of the language is to be as simple to start programming with as possible.
+Eppabasic is a new, simple web based basic language inspired by [Coolbasic](http://www.coolbasic.com/index.php?lang=en). The idea of the language is to be as simple as possible to start programming.
 
 # Code editor
 The official web site of the language (under construction) contains a web based IDE (also available as downloadable zip) with syntax highlighting, spell checking and documentation with sample programs for every command.
 
 # Running programs
-The IDE contains compiler which compile the Eppabasic code into native Javascript which is then runned in a separate window. The programs can be shared with other users via the web site of the language, but programs can also be downloaded as single .html files for offline usage.
+The IDE contains compiler which compiles the Eppabasic code into native JavaScript which is then ran in a separate window. The programs can be shared with other users via the web site of the language, but programs can also be downloaded as single .html files for offline usage.
 
 # Graphics
 The program uses html5 canvas elements for drawing, possibly with WebGl. It is yet to be desided how this is exactly to be implemented.
@@ -16,12 +16,12 @@ Drawing commands
 * TRIANGLE x1, y1, x2, y2, x3, y3
 
 # Audio
-Eppabasic supports loading audio from files and playing it back via Javascript Audio object, with html audio element as a backup implementation.
+Eppabasic supports loading audio from files and playing it back via JavaScript Audio object, with html audio element as a backup implementation.
 
-# Desing goals
+# Project goals
 * Simple to start programming with
 * Easy to make graphics
-* Works everywhere
+* Works everywhere (cross-platform)
 * Copied code works without any other tweeking (no compiler settings)
 
 # Syntax
@@ -119,7 +119,7 @@ END SUB
 ```
 
 # Extensions
-The language can be extended by extension libraries (possibly only for developers of Eppabasic). Extensions consist of Javascirpt file containing the program code of the extension and a map file mapping Eppabasic code to Javascript. For example:
+The language can be extended by extension libraries (possibly only for developers of Eppabasic). Extensions consist of JavaScript file containing the program code of the extension and a map file mapping Eppabasic code to Javascript. For example:
 
 Javascript:
 ```javascript
