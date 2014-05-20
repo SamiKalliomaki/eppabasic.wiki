@@ -82,17 +82,17 @@ SELECT a
 END SELECT
 ```
 
-## Do loops
+## Repeat loops
 ```
-DO
+REPEAT
     ' Do something
 FOREVER
 
-DO
+REPEAT
     ' Do something
 UNTIL a < b
 
-DO
+REPEAT
     ' Do something
 WHILE a != b
 ```
