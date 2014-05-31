@@ -8,5 +8,5 @@ This is a list of stuff that needs to be worked on.
     Another possible optimisation would be adding new CompilerExpressionReference-type, which wouldn't save the computed value anywhere but instead return the whole expression when value is to be taken.
 
     These both optimisation should be added via some kind of Compiler*References.
-# Better casting via Compiler*Reference
+* Better casting via Compiler*Reference
     Compiler*References know their types, so they should be able to properly cast types to each others. The main problem is with casting doubles to integers. Currently compiler casts them with ((double)|0) which is not accepted by asm.js. It should be done with (~~(double)) syntax.
