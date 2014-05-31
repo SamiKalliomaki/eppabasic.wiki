@@ -46,14 +46,14 @@ Following token types are supported and checked in this order:
 ...TODO! Complete the list
 
 ## 2. Parsing
-    Parser reads tokens via lexer and creates an Abstract Syntax Tree (ast) of tokens.
+Parser reads tokens via lexer and creates an Abstract Syntax Tree (ast) of tokens.
 
 ## 3. Typechecker
-    Checks types of every expression.
+Checks types of every expression.
 
 ## 4. Atomicchecker
-    Checks for every expression if it is atomic i.e. if it doesn't call `DRAWSCREEN` in any of its branches.
+Checks for every expression if it is atomic i.e. if it doesn't call `DRAWSCREEN` in any of its branches.
 
 ## 5. Compiler
-    Compiles ast into an asm.js compatible code.
+Compiles ast into an asm.js compatible code.
 
