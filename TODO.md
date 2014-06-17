@@ -23,7 +23,7 @@ This is a list of stuff that needs to be worked on.
 
 * toimivat taulukot (kiinteän kokoiset riittävät aluksi), sijoitus on kopiointi, välitys parametrina (kopiointi oletuksena, mutta referenssiä tarvitsee ainakin standardikirjastossa, jotta voi toteuttaa SORT jne.) (palautus funktiosta ei ole niin tärkeää)
 
-* kuvatyyppi
+* kuvatyyppi, kuvan lataus ja piirto
 
 * PRINT mahdollistaa syntaksin: PRINT a, b, c (ei tarvitse tukea omissa aliohjelmissa)
 
