@@ -2,7 +2,7 @@
 
 * Grafiikka
 * Hiiri
-* Matematiikka
+* [Matematiikka](Matematiikka)
 * Merkkijonot
 * Näppäimistö
 * Taulukot
