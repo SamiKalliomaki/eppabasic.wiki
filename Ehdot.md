@@ -24,6 +24,10 @@ ELSE
     PRINT "Häivy!"
 END IF
 ```
+Jos ehdon haarassa on vain yksi komento, sen voi kirjoittaa myös näin:
+```
+IF nimi = "Uolevi" THEN PRINT "Moikka!"
+```
 Ehdoissa voi käyttää seuraavia vertailuja:
 
 * `a = b` - `a` on sama kuin `b`
