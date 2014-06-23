@@ -3,6 +3,6 @@
 * Grafiikka
 * Hiiri
 * [Matematiikka](Matematiikka)
-* Merkkijonot
+* [Merkkijonot](Merkkijonot)
 * Näppäimistö
 * Taulukot
