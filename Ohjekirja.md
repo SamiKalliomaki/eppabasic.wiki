@@ -3,7 +3,7 @@
 ## Kielen rakenne
 
 * [Muuttujat](Muuttujat)
-* Taulukot
+* [Taulukot](Taulukko)
 * Ehtorakenteet
 * Silmukat
 * Aliohjelmat
