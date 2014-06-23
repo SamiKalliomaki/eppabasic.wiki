@@ -1,3 +1,5 @@
+[Takaisin](Ohjekirja)
+
 # Taulukot
 
 | Komento | Kuvaus |
