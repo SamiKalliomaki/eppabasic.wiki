@@ -4,7 +4,7 @@
 
 * [Muuttujat](Muuttujat)
 * [Taulukot](Taulukko)
-* [Ehdot](Ehtorakenteet)
+* [Ehtorakenteet](Ehdot)
 * Silmukat
 * Aliohjelmat
 
