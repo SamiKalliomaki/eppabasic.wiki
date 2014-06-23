@@ -2,18 +2,18 @@
 
 | Komento | Kuvaus |
 |:-------:|:------:|
-|[`ABS`](#abs)|laskee itseisarvon|
-|`COS`|laskee kulman kosinin|
-|`LOG`|laskee luonnollisen logaritmin|
-|`MAX`|palauttaa suuremman luvuista|
-|`MIN`|palauttaa pienemmän luvuista|
-|`RANDOMIZE`|alustaa satunnaislukugeneraattorin|
-|`RND`|arpoo satunnaisluvun|
-|`SIN`|laskee kulman sinin|
-|`SQR`|laskee neliöjuuren|
-|`TAN`|laskee kulman tangentin|
+|[ABS](#abs)|laskee itseisarvon|
+|[COS](#cos)|laskee kulman kosinin|
+|[LOG](#log)|laskee luonnollisen logaritmin|
+|[MAX](#max)|palauttaa suuremman luvuista|
+|[MIN](#min)|palauttaa pienemmän luvuista|
+|[RANDOMIZE](#randomize)|alustaa satunnaislukugeneraattorin|
+|[RND](#rnd)|arpoo satunnaisluvun|
+|[SIN](#sin)|laskee kulman sinin|
+|[SQR](#sqr)|laskee neliöjuuren|
+|[TAN](#tan)|laskee kulman tangentin|
 
-### ABS ###
+### ABS
 
 Funktio `ABS(x)` laskee itseisarvon luvusta `x`. Itseisarvo tarkoittaa, että jos luku on positiivinen tai nolla, se säilyy ennallaan, mutta jos luku on negatiivinen, se muuttuu positiiviseksi.
 
