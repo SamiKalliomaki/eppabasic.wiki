@@ -1,6 +1,6 @@
 [Takaisin](Ohjekirja)
 
-# Taulukko
+# Taulukot
 
 Taulukon määrittelyssä annetaan hakasuluissa taulukon koko:
 ```
