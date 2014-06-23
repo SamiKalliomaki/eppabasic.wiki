@@ -2,7 +2,7 @@
 
 | Komento | Kuvaus |
 |:-------:|:------:|
-|[ABS][]|laskee itseisarvon|
+| [ABS](#ABS) |laskee itseisarvon|
 |`COS`|laskee kulman kosinin|
 |`LOG`|laskee luonnollisen logaritmin|
 |`MAX`|palauttaa suuremman luvuista|
@@ -13,7 +13,7 @@
 |`SQR`|laskee neliöjuuren|
 |`TAN`|laskee kulman tangentin|
 
-### ABS
+### ABS ###
 
 Funktio `ABS(x)` laskee itseisarvon luvusta `x`. Itseisarvo tarkoittaa, että jos luku on positiivinen tai nolla, se säilyy ennallaan, mutta jos luku on negatiivinen, se muuttuu positiiviseksi.
 
