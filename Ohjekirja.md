@@ -5,7 +5,7 @@
 * [Muuttujat](Muuttujat)
 * [Taulukot](Taulukko)
 * [Ehtorakenteet](Ehdot)
-* Silmukat
+* [Silmukat](Silmukat)
 * Aliohjelmat
 
 ## Kirjasto
