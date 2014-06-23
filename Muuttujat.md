@@ -16,6 +16,11 @@ DIM a AS INTEGER
 DIM b AS DECIMAL
 DIM c AS STRING
 ```
+Määrittelyjä voi myös yhdistää:
+```
+DIM a AS INTEGER, b AS DECIMAL
+```
+
 
 Muuttujalle voi antaa myös arvon määrittelyssä, jolloin sen tyyppi päätellään automaattisesti:
 ```
