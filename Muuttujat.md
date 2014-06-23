@@ -20,9 +20,7 @@ Määrittelyjä voi myös yhdistää:
 ```
 DIM a AS INTEGER, b AS DECIMAL
 ```
-
-
-Muuttujalle voi antaa myös arvon määrittelyssä, jolloin sen tyyppi päätellään automaattisesti:
+Muuttujalle voi antaa arvon heti määrittelyssä, jolloin sen tyyppi päätellään automaattisesti:
 ```
 DIM a = 12
 DIM b = 7.22
