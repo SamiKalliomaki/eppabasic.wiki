@@ -1,3 +1,5 @@
+[Takaisin](Ohjekirja)
+
 # Merkkijonot
 
 | Komento | Kuvaus |
