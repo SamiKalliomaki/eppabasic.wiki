@@ -28,6 +28,7 @@ Silmukkaan voi antaa myös askeleen:
 FOR i = 3 to 8 STEP 2
     ' koodia
 NEXT
+```
 
 ## BREAK ja CONTINUE
 
