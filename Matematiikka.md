@@ -8,11 +8,11 @@ Funktio `ABS(x)` laskee itseisarvon luvusta `x`. Itseisarvo tarkoittaa, että jo
 
 ### MAX
 
-Funktio `MAX(a, b)` valitsee suuremman luvuista `a` ja `b`.
+Funktio `MAX(a, b)` palauttaa suuremman luvuista `a` ja `b`.
 
 ### MIN
 
-Funktio `MIN(a, b)` valitsee pienemmän luvuista `a` ja `b`.
+Funktio `MIN(a, b)` palauttaa pienemmän luvuista `a` ja `b`.
 
 ### SQR
 
