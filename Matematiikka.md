@@ -1,3 +1,5 @@
+[Takaisin](Ohjekirja)
+
 # Matematiikka
 
 | Komento | Kuvaus |
