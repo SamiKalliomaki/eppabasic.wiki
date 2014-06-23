@@ -2,7 +2,7 @@
 
 | Komento | Kuvaus |
 |:-------:|:------:|
-| [ABS](#ABS) |laskee itseisarvon|
+|[`ABS`](#abs)|laskee itseisarvon|
 |`COS`|laskee kulman kosinin|
 |`LOG`|laskee luonnollisen logaritmin|
 |`MAX`|palauttaa suuremman luvuista|
