@@ -1,6 +1,6 @@
 # Ohjekirja
 
-## Kielen rakenne
+## Rakenne
 
 * [Muuttujat](Muuttujat)
 * [Taulukot](Taulukko)
