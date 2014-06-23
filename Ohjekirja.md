@@ -2,7 +2,7 @@
 
 ## Kielen rakenne
 
-* Muuttujat
+* [Muuttujat](Muuttujat)
 * Taulukot
 * Ehtorakenteet
 * Silmukat
