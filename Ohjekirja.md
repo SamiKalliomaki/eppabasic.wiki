@@ -5,4 +5,4 @@
 * [Matematiikka](Matematiikka)
 * [Merkkijonot](Merkkijonot)
 * Näppäimistö
-* Taulukot
+* [Taulukot](Taulukot)
