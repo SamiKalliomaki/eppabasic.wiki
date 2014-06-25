@@ -2,7 +2,7 @@
   * [[Rakenne]]
     * [[Muuttujat]]
     * [[Taulukot]]
-    * [[Ehtorakenteet]]
+    * [Ehdot](Ehtorakenteet)
     * [[Silmukat]]
     * [[Aliohjelmat]]
   * [[Kirjasto]]
