@@ -1,3 +1,31 @@
+Tehtävää ennen EppaBasic 1.0:n julkaisua:
+
+**Henkkuli**
+
+* Break ja Continue silmukoihin (Break x mielellään lopettaa x tasoa jne.)
+* komento End (lopettaa ohjelman ja sulkee ikkunan)
+* komento Restart (käynnistää ohjelman uudestaan)
+* Boolean täysveriseksi tyypiksi (True ja False, tulostus)
+* vakiot kääntäjään (liittyy yllä olevaan)
+
+**Scintillo**
+
+* jos ei ole kirjautunut, täytyy pystyä silti lataamaan esimerkkejä
+* koodissa olevasta virheestä täytyy tulla parempi ilmoitus (rivin värittäminen punaisella on liian epäselvä ja ilmoitus ei katoa, vaikka virheen korjaisi)
+* uuden koodin aloittamisen ja latauksen pitää varmistaa, haluaako tallentaa vanhan koodin (jos sitä on muokattu)
+* jos tallentaminen epäonnistuu, tästä pitää tulla selkeämpi virheilmoitus
+* EppaBasic-foorumi
+
+**pllk**
+
+* standardikirjaston tarkistaminen ja täydentäminen
+* kattavampi manuaali, joka komennosta esimerkki
+* ohjelmoinnin opas aloittajalle (manuaali ei riitä tähän)
+
+***
+
+Vanhaa sisältöä
+
 This is a list of stuff that needs to be worked on.
 
 * Expression optimisation
