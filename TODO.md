@@ -7,6 +7,7 @@ Tehtävää ennen EppaBasic 1.0:n julkaisua:
 * komento Restart (käynnistää ohjelman uudestaan)
 * Boolean täysveriseksi tyypiksi (True ja False, tulostus)
 * vakiot kääntäjään (liittyy yllä olevaan)
+* taulukon indeksoinnissa tarkistus, että oikealla välillä
 
 **Scintillo**
 
