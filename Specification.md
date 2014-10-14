@@ -44,5 +44,14 @@ A base level statement can be any statement defined above. A base-level statemen
 ### Function definition
 ### Sub-program definition
 
+### Structure definition???
+
 ## Expression
 ## Type
+
+# Types
+## Base types
+## Casting rules
+
+# Operators
+List of them and the evaluation order...
