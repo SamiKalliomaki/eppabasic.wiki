@@ -34,7 +34,20 @@ A variable assignment consists of an identifier (a variable name defined earlier
 ```
 
 ### For
+A for statement is a loop which runs the block it defines with different index values. A for statement consists of ```For``` followed by an identifier -- the index name. Then follows ```=```-sign followed by two expressions evaluating to a number separated by ```To```. Optionally the latter can be followed by ```Step``` followed by an expression. On the next line a block follows ending with ```Next``` followed by the index name identifier.
+
+The index name is immutable. If no step is specified it is assumed to be 1. The loop must run ```⌊(end-start+1)/step⌋``` times before stopping, unless explicitly breaked.
+
+Notice that negative steps should also work.
+
+```
+For <identifier> = <expression> To <expression> [Step <expression>]
+    <block>
+Next <identifier>
+```
 ### If
+If statement is an conditional statement. It is defined by token ```If``` followed by an expression evaluating boolean followed by ```Then```. If the true branch is only one statement long, it can be defined on the same line after ```Then```. If the true branch is a block, it must begin on the next line. If the conditional statement contains 
+
 ### Do-Loop
 ### Return?
 ### Comment
