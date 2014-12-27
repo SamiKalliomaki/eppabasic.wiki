@@ -46,6 +46,14 @@ Expression1              ::= Expression1 'or' Expression2
 
 Expression               ::= Expression1
 
+TypeList                 ::= Type (',' Type)*
+                          |  empty
+
+Type                     ::= 'identifier'
+                          |  Type '[' 'number' ']'
+                          |  Type '(' TypeList ')'
+                          |  '(' TypeList ')'
+
 TypeSpecifier            ::= 'as' Type
 
 Initializer              ::= '=' Expression
