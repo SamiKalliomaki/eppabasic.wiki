@@ -4,19 +4,21 @@ Constant                 ::= 'number' | 'string'
 VariableReference        ::= 'identifier'
                           |   VariableReference '[' Expression ']'
 
-ParameterList            ::= Expression (',' Expression)*
+ParameterList            ::= Expression
                           |  empty
+                          |  ParameterList ',' Expression
 
 FunctionCall             ::= VariableReference '(' ParameterList ')'
 
 Expression7              ::= '(' Expression ')'
                           |  'not' Expression7
+                          |  '-' Expression7
                           |  Constant
                           |  FunctionCall
                           |  'identifier'
 
-Expression6              ::= Expression6 '^' Expression7
-                          |  Expression7
+Expression6              ::= Expression7
+                          |  Expression6 '^' Expression7
 
 Expression5              ::= Expression5 '*' Expression6
                           |  Expression5 '/' Expression6
