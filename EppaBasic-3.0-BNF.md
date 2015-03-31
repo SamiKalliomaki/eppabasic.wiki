@@ -59,7 +59,7 @@ TypeList                 ::= empty
                           |  Type TypeListContinuation
 
 Type                     ::= 'identifier'
-                          |  Type '[' 'number' ']'
+                          |  Type '[' Expression ']'
                           |  Type '(' TypeList ')'
                           |  '(' TypeList ')'
 
