@@ -1,12 +1,16 @@
 ```
 Constant                 ::= 'number' | 'string'
 
-VariableReference        ::= 'identifier'
-                          |   VariableReference '[' Expression ']'
+VariableReferenceContinuation ::= empty
+                               |  '[' Expression ']' VariableReferenceContinuation
 
-ParameterList            ::= Expression
-                          |  empty
-                          |  ParameterList ',' Expression
+VariableReference        ::= 'identifier' VariableReferenceContinuation
+
+ParameterListContinuation ::= empty
+                           |  ',' Expression ParameterListContinuation
+
+ParameterList            ::= empty
+                          |  Expression ParameterListContinuation
 
 FunctionCall             ::= VariableReference '(' ParameterList ')'
 
@@ -48,8 +52,11 @@ Expression1              ::= Expression1 'or' Expression2
 
 Expression               ::= Expression1
 
-TypeList                 ::= Type (',' Type)*
-                          |  empty
+TypeListContinuation     ::= empty
+                          |  ',' Type TypeListContinuation
+
+TypeList                 ::= empty
+                          |  Type TypeListContinuation
 
 Type                     ::= 'identifier'
                           |  Type '[' 'number' ']'
@@ -60,9 +67,13 @@ TypeSpecifier            ::= 'as' Type
 
 Initializer              ::= '=' Expression
 
-VariableDefinition       ::= 'dim' 'identifier' TypeSpecifier
-                          |  'dim' 'identifier' Initializer
-                          |  'dim' 'identifier' TypeSpecifier Initializer
+OptionalInitializer      ::= empty
+                          |  Initializer
+
+VariableDefinitionEnding ::= TypeSpecifier OptionalInitializer
+                         ::= Initializer
+
+VariableDefinition       ::= 'dim' 'identifier' VariableDefinitionEnding
 
 VariableAssignment       ::= VariableReference '=' Expression
 
