@@ -30,7 +30,7 @@ Expression4              ::= Expression4 '+' Expression5
                           |  Expression4 '-' Expression5
                           |  Expression5
 
-Expression3              ::= Expression3 '~' Expression4
+Expression3              ::= Expression3 '&' Expression4
                           |  Expression4
 
 Expression2              ::= Expression2 '=' Expression3
